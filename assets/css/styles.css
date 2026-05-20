@@ -500,33 +500,41 @@ header.site-header {
 
 /* Tutorial video embed */
 .video-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
   margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
-  padding: clamp(1.15rem, 2.5vw, 1.5rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
 }
 
 .video-section h2 {
   margin-top: 0;
   font-size: 1.25rem;
+  width: 100%;
 }
 
 .video-section > p:first-of-type {
   margin-top: 0.35rem;
+  width: 100%;
 }
 
 .video-embed {
   position: relative;
-  width: 100%;
-  margin: 1rem 0 0.75rem;
+  width: min(100%, 64rem);
+  margin: 1.25rem auto 0.85rem;
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-sm);
   overflow: hidden;
   border: 1px solid var(--border);
   background: var(--bg-deep);
+  box-shadow: var(--shadow-soft);
 }
 
 .video-embed iframe {
   position: absolute;
   inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   border: 0;
