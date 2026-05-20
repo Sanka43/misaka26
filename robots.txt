@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://misaka26support.com/sitemap.xml
