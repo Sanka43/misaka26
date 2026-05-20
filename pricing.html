@@ -26,6 +26,9 @@
     />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <script defer src="assets/js/main.js"></script>
+    <script
+      src="https://www.paypal.com/sdk/js?client-id=BAAhEac4kthxNqN8RbL1VMVZUbDuDGbuEJnynr8ZDOE6rkjGyOc_ktImKQviGdxcp5EdlSolh-i5yRIBVU&components=hosted-buttons&disable-funding=venmo&currency=USD"
+    ></script>
   </head>
   <body>
     <a href="#main" class="skip-link">Skip to content</a>
@@ -50,8 +53,8 @@
     <main id="main" class="section page-main">
       <div class="container">
         <header class="page-header">
-          <h1>Support packages</h1>
-          <p class="muted lead">All plans are service fees. Software is downloaded from official channels by you.</p>
+          <h1>Support plan</h1>
+          <p class="muted lead">Single fixed service fee. Software is downloaded from official channels by you.</p>
         </header>
         <div class="table-wrap card pricing-table-wrap">
           <table>
@@ -65,22 +68,10 @@
             </thead>
             <tbody>
               <tr>
-                <td>Starter Setup</td>
-                <td>Compatibility review + one setup session</td>
-                <td>$49</td>
-                <td><a class="btn btn-outline" href="https://calendly.com/" rel="noopener">Request booking</a></td>
-              </tr>
-              <tr>
-                <td>Complete Guided Flow</td>
-                <td>Full setup + feature tuning + post-check</td>
-                <td>$99</td>
-                <td><a class="btn btn-primary" href="https://www.paypal.com/paypalme/" rel="noopener">Book now</a></td>
-              </tr>
-              <tr>
-                <td>Troubleshooting Plus</td>
-                <td>Issue diagnosis + corrective plan + follow-up</td>
-                <td>$129</td>
-                <td><a class="btn btn-outline" href="mailto:sales@misaka26support.com">Start case</a></td>
+                <td>Misaka26 Support Session</td>
+                <td>Guided setup + tuning + quick troubleshooting in one session</td>
+                <td>$10</td>
+                <td><div id="paypal-container-P74SYK5SA7V7C"></div></td>
               </tr>
             </tbody>
           </table>
@@ -107,5 +98,10 @@
       </div>
       <div class="container legal">© 2026 Misaka26 Support Service</div>
     </footer>
+    <script>
+      paypal.HostedButtons({
+        hostedButtonId: "P74SYK5SA7V7C",
+      }).render("#paypal-container-P74SYK5SA7V7C");
+    </script>
   </body>
 </html>
